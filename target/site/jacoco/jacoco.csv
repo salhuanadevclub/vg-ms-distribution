@@ -1,0 +1,10 @@
+GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
+structure-microservice,pe.edu.vallegrande.ms_distribution.infrastructure.service,OrganizationService,3,0,0,0,1,0,1,0,1,0
+structure-microservice,pe.edu.vallegrande.ms_distribution.application.services.impl,DistributionScheduleServiceImpl,98,182,0,2,20,51,7,13,7,12
+structure-microservice,pe.edu.vallegrande.ms_distribution.application.services.impl,DistributionRouteServiceImpl,93,188,0,0,19,54,7,13,7,13
+structure-microservice,pe.edu.vallegrande.ms_distribution.application.services.impl,DistributionProgramServiceImpl,171,190,2,2,33,52,12,6,10,6
+structure-microservice,pe.edu.vallegrande.ms_distribution.application.services.impl,FareServiceImpl,202,101,0,2,41,31,16,8,16,7
+structure-microservice,pe.edu.vallegrande.ms_distribution.infrastructure.rest,FareRest,213,0,0,0,39,0,23,0,23,0
+structure-microservice,pe.edu.vallegrande.ms_distribution.infrastructure.rest,DistributionProgramRest,122,0,0,0,19,0,15,0,15,0
+structure-microservice,pe.edu.vallegrande.ms_distribution.infrastructure.rest,DistributionRouteRest,213,0,0,0,33,0,23,0,23,0
+structure-microservice,pe.edu.vallegrande.ms_distribution.infrastructure.rest,DistributionScheduleRest,212,0,0,0,39,0,23,0,23,0
